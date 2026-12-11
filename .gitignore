@@ -1,0 +1,18 @@
+# Logs, dependências opcionais, segredos, chaves e variáveis locais
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+*.pem
+*.key
+*.p12
+*.pfx
+dist/
+.cache/
+!.env.example
